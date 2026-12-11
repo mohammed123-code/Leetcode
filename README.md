@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/mohammed123-code/Leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/mohammed123-code/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mohammed123-code/Leetcode/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/mohammed123-code/Leetcode/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/mohammed123-code/Leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/mohammed123-code/Leetcode/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/mohammed123-code/Leetcode/tree/master/0085-maximal-rectangle) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mohammed123-code/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0040-combination-sum-ii](https://github.com/mohammed123-code/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/mohammed123-code/Leetcode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/mohammed123-code/Leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/mohammed123-code/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/mohammed123-code/Leetcode/tree/master/0090-subsets-ii) |
 | [2107-find-unique-binary-string](https://github.com/mohammed123-code/Leetcode/tree/master/2107-find-unique-binary-string) |
@@ -635,4 +637,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/mohammed123-code/Leetcode/tree/master/0416-partition-equal-subset-sum) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/mohammed123-code/Leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
