@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mohammed123-code/Leetcode/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/mohammed123-code/Leetcode/tree/master/0050-powx-n) |
 | [0234-palindrome-linked-list](https://github.com/mohammed123-code/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [1013-fibonacci-number](https://github.com/mohammed123-code/Leetcode/tree/master/1013-fibonacci-number) |
 | [3799-unique-3-digit-even-numbers](https://github.com/mohammed123-code/Leetcode/tree/master/3799-unique-3-digit-even-numbers) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/mohammed123-code/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/mohammed123-code/Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/mohammed123-code/Leetcode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/mohammed123-code/Leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mohammed123-code/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/mohammed123-code/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammed123-code/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
