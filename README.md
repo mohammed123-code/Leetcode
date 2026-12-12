@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/mohammed123-code/Leetcode/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/mohammed123-code/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mohammed123-code/Leetcode/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/mohammed123-code/Leetcode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/mohammed123-code/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/mohammed123-code/Leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/mohammed123-code/Leetcode/tree/master/0048-rotate-image) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/mohammed123-code/Leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mohammed123-code/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/mohammed123-code/Leetcode/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/mohammed123-code/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/mohammed123-code/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/mohammed123-code/Leetcode/tree/master/0139-word-break) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mohammed123-code/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/mohammed123-code/Leetcode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/mohammed123-code/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/mohammed123-code/Leetcode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/mohammed123-code/Leetcode/tree/master/0051-n-queens) |
@@ -370,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/mohammed123-code/Leetcode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/mohammed123-code/Leetcode/tree/master/0048-rotate-image) |
 | [0085-maximal-rectangle](https://github.com/mohammed123-code/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/mohammed123-code/Leetcode/tree/master/0130-surrounded-regions) |
@@ -643,6 +647,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/mohammed123-code/Leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/mohammed123-code/Leetcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/mohammed123-code/Leetcode/tree/master/0052-n-queens-ii) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/mohammed123-code/Leetcode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
