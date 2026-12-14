@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2058-concatenation-of-array](https://github.com/mohammed123-code/Leetcode/tree/master/2058-concatenation-of-array) |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/mohammed123-code/Leetcode/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
 | [2107-find-unique-binary-string](https://github.com/mohammed123-code/Leetcode/tree/master/2107-find-unique-binary-string) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/mohammed123-code/Leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/mohammed123-code/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2393-match-substring-after-replacement](https://github.com/mohammed123-code/Leetcode/tree/master/2393-match-substring-after-replacement) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/mohammed123-code/Leetcode/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/mohammed123-code/Leetcode/tree/master/1036-rotting-oranges) |
 | [2015-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/mohammed123-code/Leetcode/tree/master/2015-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/mohammed123-code/Leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3215-matrix-similarity-after-cyclic-shifts](https://github.com/mohammed123-code/Leetcode/tree/master/3215-matrix-similarity-after-cyclic-shifts) |
 ## Simulation
 |  |
@@ -422,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0949-cat-and-mouse](https://github.com/mohammed123-code/Leetcode/tree/master/0949-cat-and-mouse) |
 | [1013-fibonacci-number](https://github.com/mohammed123-code/Leetcode/tree/master/1013-fibonacci-number) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammed123-code/Leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/mohammed123-code/Leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/mohammed123-code/Leetcode/tree/master/3742-maximum-number-of-items-from-sale-i) |
 ## Monotonic Stack
 |  |
