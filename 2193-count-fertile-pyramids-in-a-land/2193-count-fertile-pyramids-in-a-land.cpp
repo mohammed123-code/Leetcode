@@ -1,6 +1,6 @@
 class Solution {
 public:
-   
+    
 
     //at eah point how many pyramid can be formed
     //formula is : min(down 3)+1 for a peak(top of pyramid)
