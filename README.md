@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2015-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/mohammed123-code/Leetcode/tree/master/2015-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2058-concatenation-of-array](https://github.com/mohammed123-code/Leetcode/tree/master/2058-concatenation-of-array) |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/mohammed123-code/Leetcode/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
+| [2103-find-all-groups-of-farmland](https://github.com/mohammed123-code/Leetcode/tree/master/2103-find-all-groups-of-farmland) |
 | [2107-find-unique-binary-string](https://github.com/mohammed123-code/Leetcode/tree/master/2107-find-unique-binary-string) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/mohammed123-code/Leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/2201-valid-arrangement-of-pairs) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0820-find-eventual-safe-states](https://github.com/mohammed123-code/Leetcode/tree/master/0820-find-eventual-safe-states) |
 | [0881-loud-and-rich](https://github.com/mohammed123-code/Leetcode/tree/master/0881-loud-and-rich) |
 | [0922-possible-bipartition](https://github.com/mohammed123-code/Leetcode/tree/master/0922-possible-bipartition) |
+| [2103-find-all-groups-of-farmland](https://github.com/mohammed123-code/Leetcode/tree/master/2103-find-all-groups-of-farmland) |
 | [2201-valid-arrangement-of-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -344,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0820-find-eventual-safe-states](https://github.com/mohammed123-code/Leetcode/tree/master/0820-find-eventual-safe-states) |
 | [0922-possible-bipartition](https://github.com/mohammed123-code/Leetcode/tree/master/0922-possible-bipartition) |
 | [1036-rotting-oranges](https://github.com/mohammed123-code/Leetcode/tree/master/1036-rotting-oranges) |
+| [2103-find-all-groups-of-farmland](https://github.com/mohammed123-code/Leetcode/tree/master/2103-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/mohammed123-code/Leetcode/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/mohammed123-code/Leetcode/tree/master/1036-rotting-oranges) |
 | [2015-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/mohammed123-code/Leetcode/tree/master/2015-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [2103-find-all-groups-of-farmland](https://github.com/mohammed123-code/Leetcode/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/mohammed123-code/Leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3215-matrix-similarity-after-cyclic-shifts](https://github.com/mohammed123-code/Leetcode/tree/master/3215-matrix-similarity-after-cyclic-shifts) |
 ## Simulation
