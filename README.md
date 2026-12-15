@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0820-find-eventual-safe-states](https://github.com/mohammed123-code/Leetcode/tree/master/0820-find-eventual-safe-states) |
 | [0881-loud-and-rich](https://github.com/mohammed123-code/Leetcode/tree/master/0881-loud-and-rich) |
 | [0922-possible-bipartition](https://github.com/mohammed123-code/Leetcode/tree/master/0922-possible-bipartition) |
+| [1120-flower-planting-with-no-adjacent](https://github.com/mohammed123-code/Leetcode/tree/master/1120-flower-planting-with-no-adjacent) |
 | [2103-find-all-groups-of-farmland](https://github.com/mohammed123-code/Leetcode/tree/master/2103-find-all-groups-of-farmland) |
 | [2201-valid-arrangement-of-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 ## Breadth-First Search
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0820-find-eventual-safe-states](https://github.com/mohammed123-code/Leetcode/tree/master/0820-find-eventual-safe-states) |
 | [0922-possible-bipartition](https://github.com/mohammed123-code/Leetcode/tree/master/0922-possible-bipartition) |
 | [1036-rotting-oranges](https://github.com/mohammed123-code/Leetcode/tree/master/1036-rotting-oranges) |
+| [1120-flower-planting-with-no-adjacent](https://github.com/mohammed123-code/Leetcode/tree/master/1120-flower-planting-with-no-adjacent) |
 | [2103-find-all-groups-of-farmland](https://github.com/mohammed123-code/Leetcode/tree/master/2103-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
@@ -489,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-loud-and-rich](https://github.com/mohammed123-code/Leetcode/tree/master/0881-loud-and-rich) |
 | [0922-possible-bipartition](https://github.com/mohammed123-code/Leetcode/tree/master/0922-possible-bipartition) |
 | [0949-cat-and-mouse](https://github.com/mohammed123-code/Leetcode/tree/master/0949-cat-and-mouse) |
+| [1120-flower-planting-with-no-adjacent](https://github.com/mohammed123-code/Leetcode/tree/master/1120-flower-planting-with-no-adjacent) |
 | [2201-valid-arrangement-of-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 ## Divide and Conquer
 |  |
@@ -679,6 +682,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0801-is-graph-bipartite](https://github.com/mohammed123-code/Leetcode/tree/master/0801-is-graph-bipartite) |
 | [0922-possible-bipartition](https://github.com/mohammed123-code/Leetcode/tree/master/0922-possible-bipartition) |
+| [1120-flower-planting-with-no-adjacent](https://github.com/mohammed123-code/Leetcode/tree/master/1120-flower-planting-with-no-adjacent) |
 ## Bipartite Graph
 |  |
 | ------- |
