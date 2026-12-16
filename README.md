@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/mohammed123-code/Leetcode/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3799-unique-3-digit-even-numbers](https://github.com/mohammed123-code/Leetcode/tree/master/3799-unique-3-digit-even-numbers) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/mohammed123-code/Leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohammed123-code/Leetcode/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohammed123-code/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4107-find-missing-elements](https://github.com/mohammed123-code/Leetcode/tree/master/4107-find-missing-elements) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
@@ -437,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammed123-code/Leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/mohammed123-code/Leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/mohammed123-code/Leetcode/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohammed123-code/Leetcode/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Monotonic Stack
 |  |
 | ------- |
