@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2107-find-unique-binary-string](https://github.com/mohammed123-code/Leetcode/tree/master/2107-find-unique-binary-string) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/mohammed123-code/Leetcode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/2201-valid-arrangement-of-pairs) |
+| [2227-sum-of-subarray-ranges](https://github.com/mohammed123-code/Leetcode/tree/master/2227-sum-of-subarray-ranges) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/mohammed123-code/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2393-match-substring-after-replacement](https://github.com/mohammed123-code/Leetcode/tree/master/2393-match-substring-after-replacement) |
 | [2634-minimum-common-value](https://github.com/mohammed123-code/Leetcode/tree/master/2634-minimum-common-value) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1320-remove-all-adjacent-duplicates-in-string-ii](https://github.com/mohammed123-code/Leetcode/tree/master/1320-remove-all-adjacent-duplicates-in-string-ii) |
 | [1552-build-an-array-with-stack-operations](https://github.com/mohammed123-code/Leetcode/tree/master/1552-build-an-array-with-stack-operations) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/mohammed123-code/Leetcode/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [2227-sum-of-subarray-ranges](https://github.com/mohammed123-code/Leetcode/tree/master/2227-sum-of-subarray-ranges) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/mohammed123-code/Leetcode/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/mohammed123-code/Leetcode/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Recursion
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/mohammed123-code/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/mohammed123-code/Leetcode/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/mohammed123-code/Leetcode/tree/master/0739-daily-temperatures) |
+| [2227-sum-of-subarray-ranges](https://github.com/mohammed123-code/Leetcode/tree/master/2227-sum-of-subarray-ranges) |
 ## Union-Find
 |  |
 | ------- |
