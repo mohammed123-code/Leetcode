@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/mohammed123-code/Leetcode/tree/master/0202-happy-number) |
 | [0227-basic-calculator-ii](https://github.com/mohammed123-code/Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/mohammed123-code/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/mohammed123-code/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mohammed123-code/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mohammed123-code/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mohammed123-code/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -704,4 +705,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0801-is-graph-bipartite](https://github.com/mohammed123-code/Leetcode/tree/master/0801-is-graph-bipartite) |
 | [0922-possible-bipartition](https://github.com/mohammed123-code/Leetcode/tree/master/0922-possible-bipartition) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mohammed123-code/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
