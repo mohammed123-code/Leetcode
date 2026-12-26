@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohammed123-code/Leetcode/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohammed123-code/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4107-find-missing-elements](https://github.com/mohammed123-code/Leetcode/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/mohammed123-code/Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4285-smallest-stable-index-ii](https://github.com/mohammed123-code/Leetcode/tree/master/4285-smallest-stable-index-ii) |
 ## Binary Search
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3799-unique-3-digit-even-numbers](https://github.com/mohammed123-code/Leetcode/tree/master/3799-unique-3-digit-even-numbers) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/mohammed123-code/Leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4107-find-missing-elements](https://github.com/mohammed123-code/Leetcode/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/mohammed123-code/Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3859-maximum-product-of-two-digits](https://github.com/mohammed123-code/Leetcode/tree/master/3859-maximum-product-of-two-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/mohammed123-code/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4107-find-missing-elements](https://github.com/mohammed123-code/Leetcode/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/mohammed123-code/Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Matrix
 |  |
@@ -427,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/mohammed123-code/Leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [3625-stone-removal-game](https://github.com/mohammed123-code/Leetcode/tree/master/3625-stone-removal-game) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/mohammed123-code/Leetcode/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4212-toggle-light-bulbs](https://github.com/mohammed123-code/Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/mohammed123-code/Leetcode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Dynamic Programming
 |  |
